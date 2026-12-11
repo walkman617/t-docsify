@@ -14,6 +14,8 @@
 - Module 4: [AWS Cloud Security](https://awsacademy.instructure.com/courses/189918/modules/items/18777338)
 - Module 5: [Networking and Content Delivery](https://awsacademy.instructure.com/courses/189918/assignments/2307701)
 - Module 6: [Compute](https://awsacademy.instructure.com/courses/189918/assignments/2307705)
+- Module 7: [Storage](https://awsacademy.instructure.com/courses/189918/assignments/2307708)
+- Module 8: [Databases](https://awsacademy.instructure.com/courses/189918/assignments/2307710)
 
 **Hands-on practice**
 - Module 4: [Lab - 1 Introduction to AWS IAM](https://awsacademy.instructure.com/courses/189918/modules/items/18777333)
