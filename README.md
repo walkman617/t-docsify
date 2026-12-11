@@ -22,3 +22,5 @@
     - [Lab - 3 Introduction to Amazon EC2](https://awsacademy.instructure.com/courses/189918/assignments/2307643)
     - [Activity - AWS Lambda](https://awsacademy.instructure.com/courses/189918/assignments/2307618)
     - [Activity - AWS Elastic Beanstalk](https://awsacademy.instructure.com/courses/189918/assignments/2307601)
+- Module 7: [Lab - 4 Working with EBS](https://awsacademy.instructure.com/courses/189918/assignments/2307650)
+- Module 8: [Lab - 5 Build a Database Server](https://awsacademy.instructure.com/courses/189918/assignments/2307658)
